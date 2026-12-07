@@ -67,6 +67,7 @@ CivicSense aims to help people report civic issues and encourage community parti
 - SafeRoute functionality
 - Community-focused civic solutions
 
+
 ### 📸 CivicSense — Screenshots
 
 <table>
@@ -83,6 +84,7 @@ CivicSense aims to help people report civic issues and encourage community parti
     <td align="center"><img src="Screenshots/app%20(6).png" width="100%" alt="CivicSense Screenshot 6"/></td>
   </tr>
 </table>
+
 
 **Development Platform:** FlutterFlow
 
