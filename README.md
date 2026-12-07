@@ -68,22 +68,24 @@ CivicSense aims to help people report civic issues and encourage community parti
 - Community-focused civic solutions
 
 
+
 ### 📸 CivicSense — Screenshots
 
 <table>
   <tr>
-    <td align="center"><img src="Screenshots/app%20(1).png" width="100%" alt="CivicSense Screenshot 1"/></td>
-    <td align="center"><img src="Screenshots/app%20(2).png" width="100%" alt="CivicSense Screenshot 2"/></td>
+    <td><img src="Screenshots/app%20(1).png" width="100%" alt="CivicSense 1"/></td>
+    <td><img src="Screenshots/app%20(2).png" width="100%" alt="CivicSense 2"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="Screenshots/app%20(3).png" width="100%" alt="CivicSense Screenshot 3"/></td>
-    <td align="center"><img src="Screenshots/app%20(4).png" width="100%" alt="CivicSense Screenshot 4"/></td>
+    <td><img src="Screenshots/app%20(3).png" width="100%" alt="CivicSense 3"/></td>
+    <td><img src="Screenshots/app%20(4).png" width="100%" alt="CivicSense 4"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="Screenshots/app%20(5).png" width="100%" alt="CivicSense Screenshot 5"/></td>
-    <td align="center"><img src="Screenshots/app%20(6).png" width="100%" alt="CivicSense Screenshot 6"/></td>
+    <td><img src="Screenshots/app%20(5).png" width="100%" alt="CivicSense 5"/></td>
+    <td><img src="Screenshots/app%20(6).png" width="100%" alt="CivicSense 6"/></td>
   </tr>
 </table>
+
 
 
 **Development Platform:** FlutterFlow
