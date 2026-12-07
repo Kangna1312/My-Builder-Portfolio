@@ -52,6 +52,8 @@ Brain Battle is an interactive learning application designed to make knowledge-b
 
 **App Link:** https://versed-brain-battle-pro.base44.app
 
+Live demo is temporarily unavailable. The project is currently under active development. Contributors are welcome!
+
 ---
 
 ## 🌍 2. CivicSense
