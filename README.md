@@ -25,6 +25,27 @@ Brain Battle is an interactive learning application designed to make knowledge-b
 - Survival Quiz
 - Rankings and user profiles
 
+ ### 📸 Brain Battle — Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="Screenshot%20(2787).png" width="100%" alt="Brain Battle 1"/></td>
+    <td align="center"><img src="Screenshot%20(2789).png" width="100%" alt="Brain Battle 2"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Screenshot%20(2790).png" width="100%" alt="Brain Battle 3"/></td>
+    <td align="center"><img src="Screenshot%20(2791).png" width="100%" alt="Brain Battle 4"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Screenshot%20(2792).png" width="100%" alt="Brain Battle 5"/></td>
+    <td align="center"><img src="Screenshot%20(2793).png" width="100%" alt="Brain Battle 6"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Screenshot%20(2794).png" width="100%" alt="Brain Battle 7"/></td>
+    <td align="center"><img src="Screenshot%20(2795).png" width="100%" alt="Brain Battle 8"/></td>
+  </tr>
+</table>  
+
 **Development Platform:** Base44
 
 **Project Status:** In Development / Beta Preparation
