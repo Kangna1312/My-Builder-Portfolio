@@ -68,23 +68,15 @@ CivicSense aims to help people report civic issues and encourage community parti
 - Community-focused civic solutions
 
 
-
-### 📸 CivicSense — Screenshots
-
-<table>
-  <tr>
-    <td><img src="Screenshots/app%20(1).png" width="100%" alt="CivicSense 1"/></td>
-    <td><img src="Screenshots/app%20(2).png" width="100%" alt="CivicSense 2"/></td>
-  </tr>
-  <tr>
-    <td><img src="Screenshots/app%20(3).png" width="100%" alt="CivicSense 3"/></td>
-    <td><img src="Screenshots/app%20(4).png" width="100%" alt="CivicSense 4"/></td>
-  </tr>
-  <tr>
-    <td><img src="Screenshots/app%20(5).png" width="100%" alt="CivicSense 5"/></td>
-    <td><img src="Screenshots/app%20(6).png" width="100%" alt="CivicSense 6"/></td>
-  </tr>
-</table>
+<div align="center">
+  <h3>CivicSense – App Screenshots</h3>
+  <img src="app%20(1)%20(1).png" width="250" alt="CivicSense Screenshot 1">
+  <img src="app%20(2)%20(1).png" width="250" alt="CivicSense Screenshot 2">
+  <img src="app%20(3)%20(1).png" width="250" alt="CivicSense Screenshot 3">
+  <img src="app%20(4)%20(1).png" width="250" alt="CivicSense Screenshot 4">
+  <img src="app%20(5)%20(1).png" width="250" alt="CivicSense Screenshot 5">
+  <img src="app%20(6)%20(1).png" width="250" alt="CivicSense Screenshot 6">
+</div>
 
 
 
